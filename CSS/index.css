@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap');
+
+:root {
+  --primary-blue: #2d5785;       /* Main branding/navy blue */
+  --accent-blue: #0676bd;        /* Bright accent/call-to-action */
+  --charcoal-gray: #484f56;      /* Text/contrast */
+  --light-gray: #dcdcdc;         /* Background contrast */
+  --off-white: #f9f9f9;          /* Base background */
+  --primary-font: 'Montserrat', sans-serif; /* Primary font */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--off-white);
+    font-family: var(--primary-font);
+}
+
+.hero_img {
+  height: calc(100vh - 109px);
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}

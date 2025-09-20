@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;1,500&display=swap');
+
+:root {
+  --primary-blue: #2d5785;       /* Main branding/navy blue */
+  --accent-blue: #0676bd;        /* Bright accent/call-to-action */
+  --charcoal-gray: #484f56;      /* Text/contrast */
+  --light-gray: #dcdcdc;         /* Background contrast */
+  --off-white: #f9f9f9;          /* Base background */
+  --primary-font: 'Montserrat', sans-serif; /* Primary font */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: var(--off-white);
+    font-family: var(--primary-font);
+}
+
+.Fourth-Section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2rem 10%;
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+}
+
+.development-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-align: right;
+}
+
+.title-underline2 {
+    width: 25rem;
+    height: 5px;
+    background-color: #000; 
+    margin-left: 6rem;
+    margin-top: 0.7rem;
+    margin-bottom: 1rem;
+}
+
+.development-text {
+    text-align: justify;
+    padding: 1.3rem 4%;
+    margin-top:  1.7rem;
+    padding-left: 20%;
+    line-height: 1.5rem;
+}
+
+.portrait-img {
+  border-radius: 0.5rem;
+}
